@@ -1,4 +1,40 @@
 {
-  "product": [],
+  "product": [
+    {
+      "name": "abdulllah",
+      "image": "Seekh_Kebab.jpg",
+      "price": "857",
+      "ratting": "4",
+      "id": "EHYuPD6dzRQ"
+    },
+    {
+      "name": "Orli Koch",
+      "image": "Pasta.jpg",
+      "price": "929",
+      "ratting": "1",
+      "id": "oH1BokKC-O8"
+    },
+    {
+      "name": "Lucius Velez",
+      "image": "Seekh_Kebab.jpg",
+      "price": "365",
+      "ratting": "2",
+      "id": "MXpHxcpSnZs"
+    },
+    {
+      "name": "Wallace Pate",
+      "image": "Seekh_Kebab.jpg",
+      "price": "286",
+      "ratting": "3",
+      "id": "hjid64xGVcg"
+    },
+    {
+      "name": "Zeph Le",
+      "image": "Chicken_Burger.jpg",
+      "price": "8",
+      "ratting": "1",
+      "id": "JLDFLpVMGNQ"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
